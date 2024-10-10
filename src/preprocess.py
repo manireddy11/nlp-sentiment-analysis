@@ -14,3 +14,12 @@ def clean_text(text):
     text = MENTION_RE.sub(" ", text)
     text = text.translate(PUNCT_TABLE)
     return WHITESPACE_RE.sub(" ", text).strip()
+
+def tokenize(text):
+    """Simple whitespace tokenizer over cleaned text."""
+    return clean_text(text).split()
+
+
+def truncate_tokens(text, max_tokens=64):
+    """Keep at most max_tokens tokens and join them back into a string."""
+    return " ".join(tokenize(text)[:max_tokens])
