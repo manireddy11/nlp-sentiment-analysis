@@ -34,3 +34,11 @@ python -m src.train_transformer --data data/sample_reviews.csv --epochs 2
 
 # tests
 pytest -q
+
+## Results
+
+See [docs/experiments.md](docs/experiments.md) and [notebooks/analysis.md](notebooks/analysis.md).
+
+## License
+
+MIT
